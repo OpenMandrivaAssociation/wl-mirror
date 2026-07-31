@@ -1,5 +1,5 @@
 Name:           wl-mirror
-Version:        0.18.3
+Version:        0.18.5
 Release:        1
 Summary:        Simple Wayland output mirror client
  
