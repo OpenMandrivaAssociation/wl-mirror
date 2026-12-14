@@ -6,7 +6,8 @@ Summary:        Simple Wayland output mirror client
 License:        GPL-3.0-or-later
 URL:            https://github.com/Ferdi265/wl-mirror
 Source0:       https://github.com/Ferdi265/wl-mirror/releases/download/v%{version}/%{name}-%{version}.tar.gz
- 
+
+BuildRequires:  make
 BuildRequires:  cmake
 BuildRequires:  gnupg
 BuildRequires:  pkgconfig(egl)
